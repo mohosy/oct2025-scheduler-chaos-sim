@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scheduler Chaos Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Scheduler Chaos Simulator</h1>
+        <p>Visualize CPU scheduling strategies under bursty workloads and failures.</p>
+      </header>
+
+      <section class="controls">
+        <label>
+          Job Count
+          <input id="jobCount" type="range" min="10" max="60" value="28" />
+          <span id="jobCountValue">28</span>
+        </label>
+
+        <label>
+          Scheduler
+          <select id="policy">
+            <option value="rr">Round Robin</option>
+            <option value="sjf">Shortest Job First</option>
+            <option value="priority">Priority Queue</option>
+          </select>
+        </label>
+
+        <label>
+          Chaos Rate
+          <input id="chaos" type="range" min="0" max="60" value="18" />
+          <span id="chaosValue">18%</span>
+        </label>
+
+        <button id="regen">Regenerate Jobs</button>
+        <button id="run">Run Simulation</button>
+      </section>
+
+      <canvas id="timeline" width="1140" height="520"></canvas>
+      <p id="stats">Generate jobs and run simulation.</p>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

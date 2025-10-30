@@ -1,0 +1,72 @@
+:root {
+  --bg0: #0a0f16;
+  --bg1: #121d2a;
+  --panel: #142332;
+  --line: #37566f;
+  --text: #e4f1ff;
+  --muted: #a9c2d8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(980px 640px at 12% -10%, #27435a 0%, transparent 45%),
+    linear-gradient(148deg, var(--bg0), var(--bg1));
+}
+
+.app {
+  width: min(1240px, 95vw);
+  margin: 1rem auto 2rem;
+}
+
+header h1 { margin: 0; }
+header p { margin-top: 0.35rem; color: var(--muted); }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+  margin: 1rem 0;
+  padding: 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--panel) 86%, black);
+}
+
+label {
+  min-width: 165px;
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+input,
+select,
+button {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #132333;
+  color: var(--text);
+  padding: 0.5rem 0.65rem;
+}
+
+button { cursor: pointer; font-weight: 700; }
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  border: 1px solid var(--line);
+  background: #081019;
+}
+
+#stats {
+  margin-top: 0.55rem;
+  color: var(--muted);
+}
